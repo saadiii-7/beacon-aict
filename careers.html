@@ -1,0 +1,592 @@
+<!doctype html>
+<html
+  lang="en"
+  style="
+    --bs-primary: #276678;
+    --bs-primary-rgb: 39, 102, 120;
+    --bs-info: #1687a7;
+    --bs-info-rgb: 22, 135, 167;
+    --bs-light: #d3e0ea;
+    --bs-light-rgb: 211, 224, 234;
+    --bs-dark: #12303b;
+    --bs-dark-rgb: 18, 48, 59;
+    --bs-body-bg: #f6f5f5;
+    --bs-body-bg-rgb: 246, 245, 245;
+    --bs-body-color: #12303b;
+    --bs-body-color-rgb: 18, 48, 59;
+    --bs-link-color: #276678;
+    --bs-link-color-rgb: 39, 102, 120;
+    --bs-link-hover-color-rgb: 18, 48, 59;
+    --bs-primary-bg-subtle: #d3e0ea;
+    --bs-primary-text-emphasis: #12303b;
+  "
+>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Career Paths – Beacon</title>
+    <link href="bootstrap.min.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav
+      class="navbar navbar-expand-md sticky-top bg-primary shadow"
+      data-bs-theme="dark"
+    >
+      <div class="container">
+        <a
+          class="navbar-brand d-flex align-items-center gap-2"
+          href="index.html"
+          ><img src="svgs/logo.svg" height="36" /><span
+            class="text-white text-uppercase fs-4"
+            style="
+              font-family:
+                &quot;Orbitron&quot;, &quot;Eurostile&quot;,
+                &quot;Bahnschrift&quot;, sans-serif;
+              font-weight: 800;
+              letter-spacing: 0.22em;
+              text-shadow:
+                0 0 12px #8fd8ee,
+                0 0 28px #1687a7;
+            "
+            >Beacon</span
+          ></a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#m"
+         
+         
+         
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="m">
+          <ul
+            class="nav nav-pills flex-column flex-md-row ms-md-auto mt-3 mt-md-0 p-1 gap-1 rounded-5 bg-white bg-opacity-10 border border-light border-opacity-25"
+            style="
+              --bs-nav-link-color: #fff;
+              --bs-nav-link-hover-color: #d3e0ea;
+              --bs-nav-pills-link-active-bg: #f6f5f5;
+              --bs-nav-pills-link-active-color: #12303b;
+              font-family:
+                Bahnschrift, &quot;Avenir Next&quot;, &quot;Trebuchet MS&quot;,
+                &quot;Segoe UI&quot;, system-ui, sans-serif;
+              font-weight: 600;
+              letter-spacing: 0.04em;
+            "
+          >
+            <li class="nav-item">
+              <a class="nav-link rounded-pill px-3" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link rounded-pill px-3 active"
+                href="careers.html"
+               
+                >Career Paths</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link rounded-pill px-3" href="trends.html"
+                >Industry Trends</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link rounded-pill px-3" href="faq.html">FAQs</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main id="app"></main>
+
+    <footer class="bg-dark text-light py-4 text-center mt-5">
+      <div class="container">
+        <img src="svgs/logo.svg" height="24" class="me-1" />Beacon – A
+        Digital Hub for Freshmen Discovering Tech Career Pathways. AICT Project
+        2026.
+      </div>
+    </footer>
+
+    <script src="bootstrap.bundle.min.js"></script>
+    <script>
+      const A = 'fill="#1687A7" stroke="none"';
+      const I = {
+        backend: `<rect x="3" y="3.5" width="18" height="7" rx="2.2"/><rect x="3" y="13.5" width="18" height="7" rx="2.2"/><circle cx="7" cy="7" r="1.1" ${A}/><circle cx="7" cy="17" r="1.1" ${A}/><path d="M12 7h5M12 17h5"/>`,
+        frontend: `<rect x="3" y="4" width="18" height="15" rx="2.5"/><path d="M3 9h18M8 13h4M8 16h2.5"/><circle cx="6" cy="6.5" r=".9" ${A}/><rect x="14.5" y="12" width="4" height="4" rx="1" ${A}/>`,
+        fullstack: `<path d="M12 3 3 8l9 5 9-5-9-5Z" fill="#1687A7" fill-opacity=".25"/><path d="m3 12.5 9 5 9-5"/><path d="m3 16.5 9 5 9-5"/>`,
+        android: `<rect x="6.5" y="2.5" width="11" height="19" rx="2.8"/><path d="M10.5 5h3"/><path d="m10.3 10-2 2 2 2M13.7 10l2 2-2 2"/><circle cx="12" cy="18.2" r="1" ${A}/>`,
+        devops: `<path d="M12 12c-1.7-2.6-3.2-4-5.2-4a4 4 0 1 0 0 8c2 0 3.5-1.4 5.2-4Zm0 0c1.7 2.6 3.2 4 5.2 4a4 4 0 1 0 0-8c-2 0-3.5 1.4-5.2 4Z"/><circle cx="12" cy="12" r="1.7" ${A}/>`,
+        ai: `<rect x="6" y="6" width="12" height="12" rx="2.8"/><path d="M9 2.5V6M15 2.5V6M9 18v3.5M15 18v3.5M2.5 9H6M2.5 15H6M18 9h3.5M18 15h3.5"/><path d="M12 9.2l1 2.3 2.3 1-2.3 1-1 2.3-1-2.3-2.3-1 2.3-1Z" ${A}/>`,
+        analyst: `<path d="M3 20.5h18"/><rect x="5" y="12" width="3.5" height="8.5" rx="1"/><rect x="10.3" y="7" width="3.5" height="13.5" rx="1" ${A}/><rect x="15.5" y="3.5" width="3.5" height="17" rx="1"/>`,
+        security: `<path d="M12 2.8 4.5 5.6v5.6c0 4.6 3 8.2 7.5 10 4.5-1.8 7.5-5.4 7.5-10V5.6L12 2.8Z" fill="#1687A7" fill-opacity=".2"/><path d="m8.7 12 2.4 2.4 4.3-4.6"/>`,
+        qa: `<circle cx="10.5" cy="10.5" r="6.5" fill="#1687A7" fill-opacity=".2"/><path d="m15.5 15.5 5 5"/><path d="m7.8 10.6 2 2 3.4-3.6"/>`,
+        architect: `<rect x="9" y="2.5" width="6" height="5" rx="1.2" ${A}/><rect x="2.5" y="16.5" width="6" height="5" rx="1.2"/><rect x="15.5" y="16.5" width="6" height="5" rx="1.2"/><path d="M12 7.5V12M5.5 16.5V12h13v4.5"/>`,
+        cloud: `<path d="M7 18.5a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 11a3.8 3.8 0 0 1-.5 7.5H7Z" fill="#1687A7" fill-opacity=".2"/><path d="M12 17v-5m-2 2 2-2 2 2"/>`,
+        dataeng: `<ellipse cx="12" cy="6" rx="7" ry="3" fill="#1687A7" fill-opacity=".25"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/>`,
+        uiux: `<path d="M4 20l1-4.5L16.5 4a2.1 2.1 0 0 1 3 3L8 18.5 4 20Z"/><path d="m14.5 6 3.5 3.5"/><circle cx="19.5" cy="19.5" r="1.7" ${A}/>`,
+        robotics: `<rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 8V5"/><circle cx="12" cy="3.6" r="1.3" ${A}/><circle cx="9.3" cy="13" r="1.3" ${A}/><circle cx="14.7" cy="13" r="1.3" ${A}/><path d="M9.5 16.5h5M2.5 12.5v3M21.5 12.5v3"/>`,
+        arvr: `<path d="M3 9.5A2.5 2.5 0 0 1 5.5 7h13A2.5 2.5 0 0 1 21 9.5v5a2.5 2.5 0 0 1-2.5 2.5h-3.3l-1.4-2.2a2 2 0 0 0-3.6 0L8.8 17H5.5A2.5 2.5 0 0 1 3 14.5v-5Z"/><circle cx="8" cy="12" r="1.6" ${A}/><circle cx="16" cy="12" r="1.6" ${A}/>`,
+      };
+      const ic = (k, s = 32, b = "bg-light") =>
+        `<span class="d-inline-flex align-items-center justify-content-center flex-shrink-0 rounded-4 ${b} p-3"><svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="#276678" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${I[k]}</svg></span>`;
+      const D = [
+        {
+          id: "backend",
+          n: "Backend Engineer",
+          c: "Web",
+          dm: 5,
+          t: "The engine room of every app.",
+          d: "Backend engineers design the servers, APIs and databases that store data, apply business rules and keep apps fast and secure.",
+          tr: "Every business runs on APIs and cloud services, so demand stays high. Microservices, serverless and event-driven design are growing.",
+          l: ["Java", "Python", "JavaScript (Node.js)", "Go", "C#", "SQL"],
+          s: [
+            "REST and GraphQL APIs",
+            "Databases (PostgreSQL, MongoDB)",
+            "Authentication and security basics",
+            "Git and automated testing",
+            "Caching, queues and scaling",
+          ],
+          r: [
+            "Learn one language and Git",
+            "Build a CRUD REST API",
+            "Learn SQL plus one NoSQL database",
+            "Add login, tests and deploy it online",
+          ],
+        },
+        {
+          id: "frontend",
+          n: "Frontend Engineer",
+          c: "Web",
+          dm: 4,
+          t: "Turn designs into interfaces people love.",
+          d: "Frontend engineers build everything users see and touch: responsive layouts, interactions, accessibility and speed.",
+          tr: "Component frameworks like React lead the market. Performance, accessibility and TypeScript are the fastest-growing expectations.",
+          l: ["HTML", "CSS", "JavaScript", "TypeScript"],
+          s: [
+            "Responsive design (Bootstrap, Tailwind)",
+            "React, Vue or Angular",
+            "Accessibility (WCAG)",
+            "Browser DevTools",
+            "Calling APIs",
+          ],
+          r: [
+            "Master HTML, CSS and JavaScript",
+            "Build three responsive pages",
+            "Learn a framework such as React",
+            "Publish a portfolio site",
+          ],
+        },
+        {
+          id: "fullstack",
+          n: "Full-Stack Developer",
+          c: "Web",
+          dm: 4,
+          t: "One person, the whole product.",
+          d: "Full-stack developers work on both the interface and the server, so they can take a feature from idea to launch.",
+          tr: "Startups and small teams prize people who can cover the whole stack. Meta-frameworks like Next.js make this path popular.",
+          l: ["JavaScript", "TypeScript", "Python", "SQL", "HTML and CSS"],
+          s: [
+            "Frontend framework",
+            "Backend framework (Express, Django)",
+            "Databases",
+            "Git and deployment",
+            "API design",
+          ],
+          r: [
+            "Learn frontend basics",
+            "Learn one backend language",
+            "Build a login-based app with a database",
+            "Deploy it and write a README",
+          ],
+        },
+        {
+          id: "android",
+          n: "Android Developer",
+          c: "Mobile",
+          dm: 3,
+          t: "Apps for billions of pockets.",
+          d: "Android developers build and maintain apps for phones, tablets, watches and TVs, from design handoff to Play Store release.",
+          tr: "Demand is steady. Kotlin and Jetpack Compose are now the standard, and cross-platform tools like Flutter are growing.",
+          l: ["Kotlin", "Java", "Dart (Flutter)"],
+          s: [
+            "Android Studio",
+            "Jetpack Compose and Material design",
+            "Room database and REST APIs",
+            "App lifecycle and architecture (MVVM)",
+            "Publishing on Google Play",
+          ],
+          r: [
+            "Learn Kotlin basics",
+            "Build a to-do app",
+            "Add an API and local storage",
+            "Publish or demo a polished app",
+          ],
+        },
+        {
+          id: "devops",
+          n: "DevOps Engineer",
+          c: "Infrastructure & Security",
+          dm: 5,
+          t: "Ship faster, break less.",
+          d: "DevOps engineers automate how software is built, tested, deployed and monitored, so teams can release safely and often.",
+          tr: "Platform engineering, Kubernetes and infrastructure as code keep this one of the most in-demand roles.",
+          l: ["Bash", "Python", "Go", "YAML"],
+          s: [
+            "Linux and networking",
+            "Docker and Kubernetes",
+            "CI/CD (GitHub Actions, Jenkins)",
+            "Terraform or other infrastructure as code",
+            "Monitoring and logging",
+          ],
+          r: [
+            "Get comfortable with Linux",
+            "Containerize an app with Docker",
+            "Build a CI/CD pipeline",
+            "Deploy to a cloud with Terraform",
+          ],
+        },
+        {
+          id: "ai",
+          n: "AI Engineer",
+          c: "Data & AI",
+          dm: 5,
+          t: "Build products that learn.",
+          d: "AI engineers train, tune and deploy machine learning models and LLM-powered features that solve real problems.",
+          tr: "Generative AI has moved from experiments into everyday products, and companies in every industry are hiring for it.",
+          l: ["Python", "SQL", "C++ (performance work)", "JavaScript"],
+          s: [
+            "Machine learning and deep learning (PyTorch, TensorFlow)",
+            "LLMs, prompting and RAG",
+            "Math: linear algebra, probability",
+            "Model deployment (MLOps)",
+            "Data handling with pandas",
+          ],
+          r: [
+            "Learn Python and basic statistics",
+            "Train a simple ML model",
+            "Build an app using an LLM API",
+            "Deploy a model and document it",
+          ],
+        },
+        {
+          id: "analyst",
+          n: "Data Analyst",
+          c: "Data & AI",
+          dm: 4,
+          t: "Turn numbers into decisions.",
+          d: "Data analysts collect, clean and study data, then explain what it means through dashboards and clear stories.",
+          tr: "Companies of all sizes want data-driven decisions, making this one of the friendliest entry points into tech.",
+          l: ["SQL", "Python", "R"],
+          s: [
+            "Excel and Google Sheets",
+            "Power BI or Tableau",
+            "Statistics",
+            "Data cleaning",
+            "Presenting findings",
+          ],
+          r: [
+            "Learn Excel and basic statistics",
+            "Learn SQL queries",
+            "Build a dashboard from a public dataset",
+            "Write up your findings",
+          ],
+        },
+        {
+          id: "security",
+          n: "Cybersecurity Engineer",
+          c: "Infrastructure & Security",
+          dm: 5,
+          t: "Defend what others build.",
+          d: "Cybersecurity engineers find weaknesses, harden systems, monitor threats and respond when something goes wrong.",
+          tr: "Attacks keep rising and many countries report a shortage of security professionals, so hiring stays strong.",
+          l: ["Python", "Bash", "C", "JavaScript", "SQL"],
+          s: [
+            "Networking and Linux",
+            "OWASP Top 10",
+            "Penetration testing tools",
+            "Incident response",
+            "Cloud security",
+          ],
+          r: [
+            "Learn networking and Linux",
+            "Practice on safe labs (TryHackMe, Hack The Box)",
+            "Study for an entry cert such as Security+",
+            "Specialize: offense, defense or cloud",
+          ],
+        },
+        {
+          id: "qa",
+          n: "QA Engineer",
+          c: "Design & Quality",
+          dm: 3,
+          t: "Quality is a skill, not an afterthought.",
+          d: "QA engineers plan tests, find bugs and automate checks so users get software that works.",
+          tr: "Manual testing is shrinking while test automation is growing. Engineers who can code tests are in demand.",
+          l: ["Java", "Python", "JavaScript"],
+          s: [
+            "Test planning and bug reporting",
+            "Selenium, Cypress or Playwright",
+            "API testing (Postman)",
+            "CI pipelines",
+            "Jira or similar tracking tools",
+          ],
+          r: [
+            "Learn testing basics",
+            "Write manual test cases",
+            "Automate a web test with Playwright",
+            "Add tests to a CI pipeline",
+          ],
+        },
+        {
+          id: "architect",
+          n: "Software Architect",
+          c: "Design & Quality",
+          dm: 3,
+          t: "See the whole system.",
+          d: "Software architects decide how large systems are structured, which technologies to use and how to balance speed, cost and reliability.",
+          tr: "This is a senior role reached after years of development. Cloud-native and distributed design skills are the main growth areas.",
+          l: ["Java", "C#", "Python", "Go (any one, deeply)"],
+          s: [
+            "Design patterns",
+            "System design",
+            "Cloud architecture",
+            "Trade-off analysis",
+            "Communication with teams",
+          ],
+          r: [
+            "Become a strong developer first",
+            "Study design patterns",
+            "Practice system design problems",
+            "Lead a project’s technical design",
+          ],
+        },
+        {
+          id: "cloud",
+          n: "Cloud Engineer",
+          c: "Infrastructure & Security",
+          dm: 5,
+          t: "Run software on the world’s computers.",
+          d: "Cloud engineers design, deploy and manage applications and infrastructure on platforms like AWS, Azure and Google Cloud.",
+          tr: "As more companies move off their own servers, cloud skills show up in job listings for almost every IT role.",
+          l: ["Python", "Bash", "Go", "YAML and JSON"],
+          s: [
+            "AWS, Azure or GCP",
+            "Networking",
+            "Infrastructure as code",
+            "IAM and cloud security",
+            "Cost management",
+          ],
+          r: [
+            "Learn networking and Linux",
+            "Get a beginner cloud certification",
+            "Host a website on a cloud provider",
+            "Automate it with Terraform",
+          ],
+        },
+        {
+          id: "dataeng",
+          n: "Data Engineer",
+          c: "Data & AI",
+          dm: 4,
+          t: "Keep the data flowing.",
+          d: "Data engineers build the pipelines and storage systems that move, clean and prepare data for analysts and AI teams.",
+          tr: "Every AI and analytics project depends on reliable data, so this role is growing alongside them.",
+          l: ["Python", "SQL", "Scala", "Java"],
+          s: [
+            "ETL and ELT pipelines",
+            "Apache Spark",
+            "Airflow",
+            "Data warehouses (BigQuery, Snowflake)",
+            "Kafka and streaming",
+          ],
+          r: [
+            "Master SQL and Python",
+            "Build a small ETL script",
+            "Learn Airflow and a warehouse",
+            "Build an end-to-end pipeline",
+          ],
+        },
+        {
+          id: "uiux",
+          n: "UI/UX Designer",
+          c: "Design & Quality",
+          dm: 4,
+          t: "Design products people enjoy using.",
+          d: "UI/UX designers research users, map their journeys and craft interfaces that are clear, attractive and easy to use.",
+          tr: "Companies compete on user experience, so design roles keep growing, especially in product teams that work side by side with developers and use AI-assisted design tools.",
+          l: ["HTML", "CSS", "Basic JavaScript"],
+          s: [
+            "User research and personas",
+            "Wireframing and prototyping (Figma)",
+            "Visual design and typography",
+            "Usability testing",
+            "Design systems",
+          ],
+          r: [
+            "Learn core design principles",
+            "Master Figma",
+            "Redesign an existing app",
+            "Publish a case-study portfolio",
+          ],
+        },
+        {
+          id: "robotics",
+          n: "Robotics & IoT Engineer",
+          c: "Emerging Tech",
+          dm: 4,
+          t: "Software that senses and moves in the real world.",
+          d: "Robotics and IoT engineers program devices, sensors and robots, and connect hardware to software and the cloud.",
+          tr: "Smart devices, automation and drones are spreading through factories, farms, homes and cities, so engineers who bridge hardware and software are in demand.",
+          l: ["C", "C++", "Python", "Rust"],
+          s: [
+            "Electronics basics (Arduino, Raspberry Pi)",
+            "Sensors and microcontrollers",
+            "ROS (Robot Operating System)",
+            "Networking protocols such as MQTT",
+            "Linux and embedded systems",
+          ],
+          r: [
+            "Learn C and Python",
+            "Build an Arduino project",
+            "Connect a Raspberry Pi to the cloud",
+            "Build a small robot or smart device",
+          ],
+        },
+        {
+          id: "arvr",
+          n: "AR/VR Developer",
+          c: "Emerging Tech",
+          dm: 3,
+          t: "Build worlds you can step into.",
+          d: "AR/VR developers create immersive apps and experiences for headsets, phones and glasses, from training simulations to games.",
+          tr: "Spatial computing is growing as headsets and AR glasses improve. The market is still young, so it suits curious builders who like to experiment.",
+          l: ["C#", "C++", "JavaScript (WebXR)"],
+          s: [
+            "Unity or Unreal Engine",
+            "3D math basics",
+            "3D modelling basics (Blender)",
+            "Performance optimization",
+            "UX for immersive apps",
+          ],
+          r: [
+            "Learn C# and Unity basics",
+            "Build a simple 3D scene",
+            "Make an AR app for your phone",
+            "Publish a demo video",
+          ],
+        },
+      ];
+      const DL = {
+        3: "Steady Demand",
+        4: "High Demand",
+        5: "Very High Demand",
+      };
+      const CATS = ["All", ...new Set(D.map((x) => x.c))];
+      const CARD = "card border-0 border-top border-4 border-info shadow-sm",
+        BP =
+          "--bs-btn-bg:#276678;--bs-btn-border-color:#276678;--bs-btn-hover-bg:#1d5161;--bs-btn-hover-border-color:#1d5161;--bs-btn-active-bg:#1d5161;--bs-btn-active-border-color:#1d5161;--bs-btn-focus-shadow-rgb:39,102,120",
+        BO =
+          "--bs-btn-color:#276678;--bs-btn-border-color:#276678;--bs-btn-hover-bg:#276678;--bs-btn-hover-border-color:#276678;--bs-btn-active-bg:#276678;--bs-btn-active-border-color:#276678;--bs-btn-focus-shadow-rgb:39,102,120";
+      const app = document.getElementById("app");
+      const cur = D.find(
+        (x) => x.id === new URLSearchParams(location.search).get("p"),
+      );
+      cur ? detail(cur) : list();
+
+      function list() {
+        app.innerHTML = `<header class="bg-light py-5"><div class="container"><h1 class="fw-bold" style="font-family:'Orbitron','Eurostile','Bahnschrift',sans-serif;font-weight:800;letter-spacing:.02em">Career Paths</h1><p class="lead mb-0">Pick a path to see what it is, where it is heading and what to learn.</p></div></header>
+<div class="container py-4"><div class="row g-3 mb-3">
+<div class="col-lg-5"><div class="form-floating"><input id="s" type="search" class="form-control" placeholder="Search"><label for="s">Search paths or skills…</label></div></div>
+<div class="col-6 col-lg-3"><div class="form-floating"><select id="fc" class="form-select">${CATS.map((c) => `<option value="${c}">${c === "All" ? "All fields" : c}</option>`).join("")}</select><label for="fc">Field</label></div></div>
+<div class="col-6 col-lg-3"><div class="form-floating"><select id="fd" class="form-select"><option value="0">Any level</option><option value="5">Very high demand</option><option value="4">High demand</option><option value="3">Steady demand</option></select><label for="fd">Demand</label></div></div>
+<div class="col-lg-1 d-grid"><button id="rs" type="button" class="btn btn-outline-primary" style="${BO}">Reset</button></div></div>
+<p id="cnt" class="text-secondary"></p><div class="row g-4" id="g"></div></div>`;
+        const draw = () => {
+          const k = s.value.toLowerCase().trim(),
+            c = fc.value,
+            d = +fd.value;
+          const r = D.filter(
+            (x) =>
+              (c === "All" || x.c === c) &&
+              (!d || x.dm === d) &&
+              (x.n + x.t + x.l.join() + x.s.join()).toLowerCase().includes(k),
+          );
+          cnt.textContent =
+            r.length + " path" + (r.length === 1 ? "" : "s") + " shown";
+          g.innerHTML = r.length
+            ? r
+                .map(
+                  (x) =>
+                    `<div class="col-md-6 col-lg-4"><a class="${CARD} h-100 p-4 text-decoration-none text-reset" href="careers.html?p=${x.id}"><div>${ic(x.id)}</div><h2 class="h5 mt-3">${x.n}</h2><p>${x.t}</p><div class="mt-auto"><span class="badge text-bg-light">${DL[x.dm]}</span> <span class="badge text-bg-light">${x.c}</span></div></a></div>`,
+                )
+                .join("")
+            : `<p>No paths match. Try a different word, like “python” or “mobile”.</p>`;
+        };
+        s.oninput = fc.onchange = fd.onchange = draw;
+        rs.onclick = () => {
+          s.value = "";
+          fc.value = "All";
+          fd.value = "0";
+          draw();
+        };
+        draw();
+      }
+
+      function detail(x) {
+        document.title = x.n + " – Beacon";
+        const i = D.indexOf(x),
+          pv = D[(i + D.length - 1) % D.length],
+          nx = D[(i + 1) % D.length];
+        app.innerHTML = `<header class="bg-light py-5"><div class="container"><a href="careers.html" class="fw-semibold">Back to All Paths</a>
+<h1 class="fw-bold mt-3 d-flex align-items-center gap-3">${ic(x.id, 40, "bg-white")}${x.n}</h1><p class="lead mb-0">${x.t}</p></div></header>
+<div class="container py-4"><div class="row g-4">
+<div class="col-lg-7">
+<div class="${CARD} p-4 mb-4"><h2 class="h4">What You Will Do</h2><p class="mb-0">${x.d}</p></div>
+<div class="${CARD} p-4 mb-4"><h2 class="h4">Where It Is Heading</h2><p>${x.tr}</p>
+<div class="d-flex justify-content-between"><strong>${DL[x.dm]}</strong><span>${x.dm} of 5</span></div>
+<div class="progress bg-light"><div class="progress-bar bg-primary" style="width:${x.dm * 20}%"></div></div></div>
+<div class="${CARD} p-4 mb-4"><h2 class="h4">Languages to Learn</h2><div class="d-flex flex-wrap gap-2">${x.l.map((l) => `<span class="badge text-bg-light fs-6">${l}</span>`).join("")}</div></div>
+<div class="${CARD} p-4"><h2 class="h4">Starter Roadmap</h2><ol class="mb-0">${x.r.map((r) => `<li class="mb-1">${r}</li>`).join("")}</ol></div>
+</div>
+<div class="col-lg-5"><div class="${CARD} p-4 sticky-top" style="top:5.5rem"><h2 class="h4">Skill Readiness Check</h2>
+<p>Tap the skills you already have.</p>
+${x.s.map((k, j) => `<input type="checkbox" class="btn-check" id="k${j}" autocomplete="off"><label class="btn btn-outline-primary text-start w-100 mb-2" style="${BO}" for="k${j}">${k}</label>`).join("")}
+<div class="progress bg-light my-3"><div class="progress-bar bg-primary" id="pb" style="width:0%">0%</div></div>
+<p id="msg" class="mb-0 fw-semibold">Start tapping to see your progress.</p></div></div>
+</div>
+<div class="d-flex justify-content-between mt-4"><a class="btn btn-outline-primary" style="${BO}" href="careers.html?p=${pv.id}">${pv.n}</a><a class="btn btn-primary" style="${BP}" href="careers.html?p=${nx.id}">${nx.n}</a></div></div>`;
+        const boxes = [...app.querySelectorAll(".btn-check")];
+        boxes.forEach(
+          (b) =>
+            (b.onchange = () => {
+              const p = Math.round(
+                (boxes.filter((b) => b.checked).length / boxes.length) * 100,
+              );
+              pb.style.width = p + "%";
+              pb.textContent = p + "%";
+              msg.textContent =
+                p === 0
+                  ? "Start tapping to see your progress."
+                  : p < 40
+                    ? "Great start. Everyone begins here."
+                    : p < 80
+                      ? "You are well on your way."
+                      : p < 100
+                        ? "Almost there. Time to build a project."
+                        : "You are ready. Build something and show it off.";
+            }),
+        );
+      }
+    </script>
+  </body>
+</html>

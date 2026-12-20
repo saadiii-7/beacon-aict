@@ -1,0 +1,215 @@
+<!doctype html>
+<html
+  lang="en"
+  style="
+    --bs-primary: #276678;
+    --bs-primary-rgb: 39, 102, 120;
+    --bs-info: #1687a7;
+    --bs-info-rgb: 22, 135, 167;
+    --bs-light: #d3e0ea;
+    --bs-light-rgb: 211, 224, 234;
+    --bs-dark: #12303b;
+    --bs-dark-rgb: 18, 48, 59;
+    --bs-body-bg: #f6f5f5;
+    --bs-body-bg-rgb: 246, 245, 245;
+    --bs-body-color: #12303b;
+    --bs-body-color-rgb: 18, 48, 59;
+    --bs-link-color: #276678;
+    --bs-link-color-rgb: 39, 102, 120;
+    --bs-link-hover-color-rgb: 18, 48, 59;
+    --bs-primary-bg-subtle: #d3e0ea;
+    --bs-primary-text-emphasis: #12303b;
+  "
+>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>FAQs – Beacon</title>
+    <link href="bootstrap.min.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav
+      class="navbar navbar-expand-md sticky-top bg-primary shadow"
+      data-bs-theme="dark"
+    >
+      <div class="container">
+        <a
+          class="navbar-brand d-flex align-items-center gap-2"
+          href="index.html"
+          ><img src="svgs/logo.svg" height="36" /><span
+            class="text-white text-uppercase fs-4"
+            style="
+              font-family:
+                &quot;Orbitron&quot;, &quot;Eurostile&quot;,
+                &quot;Bahnschrift&quot;, sans-serif;
+              font-weight: 800;
+              letter-spacing: 0.22em;
+              text-shadow:
+                0 0 12px #8fd8ee,
+                0 0 28px #1687a7;
+            "
+            >Beacon</span
+          ></a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#m"
+         
+         
+         
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="m">
+          <ul
+            class="nav nav-pills flex-column flex-md-row ms-md-auto mt-3 mt-md-0 p-1 gap-1 rounded-5 bg-white bg-opacity-10 border border-light border-opacity-25"
+            style="
+              --bs-nav-link-color: #fff;
+              --bs-nav-link-hover-color: #d3e0ea;
+              --bs-nav-pills-link-active-bg: #f6f5f5;
+              --bs-nav-pills-link-active-color: #12303b;
+              font-family:
+                Bahnschrift, &quot;Avenir Next&quot;, &quot;Trebuchet MS&quot;,
+                &quot;Segoe UI&quot;, system-ui, sans-serif;
+              font-weight: 600;
+              letter-spacing: 0.04em;
+            "
+          >
+            <li class="nav-item">
+              <a class="nav-link rounded-pill px-3" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link rounded-pill px-3" href="careers.html"
+                >Career Paths</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link rounded-pill px-3" href="trends.html"
+                >Industry Trends</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link rounded-pill px-3 active"
+                href="faq.html"
+               
+                >FAQs</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="bg-light py-5">
+      <div class="container">
+        <h1
+          class="fw-bold"
+          style="
+            font-family:
+              &quot;Orbitron&quot;, &quot;Eurostile&quot;,
+              &quot;Bahnschrift&quot;, sans-serif;
+            font-weight: 800;
+            letter-spacing: 0.02em;
+          "
+        >
+          Frequently Asked Questions
+        </h1>
+        <p class="lead mb-0">
+          Quick answers for freshmen starting out in tech.
+        </p>
+      </div>
+    </header>
+
+    <main class="container py-5">
+      <div class="row justify-content-center">
+        <div class="col-lg-9">
+          <input
+            id="s"
+            class="form-control form-control-lg mb-4"
+            placeholder="Search Questions…"
+          />
+          <div
+            class="accordion"
+            id="ac"
+            style="
+              --bs-accordion-btn-focus-box-shadow: 0 0 0 0.25rem
+                rgba(39, 102, 120, 0.25);
+            "
+          ></div>
+          <p id="none" class="d-none">
+            No questions match. Try a different word.
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="bg-dark text-light py-4 text-center">
+      <div class="container">
+        <img src="svgs/logo.svg" height="24" class="me-1" />Beacon – A
+        Digital Hub for Freshmen Discovering Tech Career Pathways. AICT Project
+        2026.
+      </div>
+    </footer>
+
+    <script src="bootstrap.bundle.min.js"></script>
+    <script>
+      const F = [
+        [
+          "What is Beacon?",
+          "Beacon is a guide for freshmen who want to explore tech careers. Each path page explains the role, where it is heading and what to learn.",
+        ],
+        [
+          "Do I need to be great at math?",
+          "Not for most paths. Web, mobile, QA and DevOps rely more on logic and practice. AI and data science use more math, but you can learn it step by step.",
+        ],
+        [
+          "Which path is easiest for a beginner?",
+          "Frontend development and data analysis have gentle starts with quick, visible results. Easy to start does not mean easy to master, so choose what you enjoy.",
+        ],
+        [
+          "Which programming language should I learn first?",
+          "Python is a friendly first choice for most people. If you like building websites, start with HTML, CSS and JavaScript.",
+        ],
+        [
+          "Do I need a degree to get a tech job?",
+          "A degree helps, but many employers now value projects, certifications and a good portfolio just as much.",
+        ],
+        [
+          "How long until I am job-ready?",
+          "It depends on your pace. With steady practice, many learners reach internship level in 6 to 12 months. Consistency beats speed.",
+        ],
+        [
+          "Can I switch paths later?",
+          "Yes. Many skills overlap, such as Git, SQL, APIs and problem solving. Switching is common and normal.",
+        ],
+        [
+          "How do I build a portfolio?",
+          "Build two or three small projects, put them on GitHub with a clear README, and share a live link when you can.",
+        ],
+      ];
+      const ac = document.getElementById("ac");
+      ac.innerHTML = F.map(
+        (f, i) =>
+          `<div class="accordion-item" data-t="${(f[0] + f[1]).toLowerCase()}"><h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#a${i}">${f[0]}</button></h2><div id="a${i}" class="accordion-collapse collapse" data-bs-parent="#ac"><div class="accordion-body">${f[1]}</div></div></div>`,
+      ).join("");
+      s.oninput = () => {
+        let n = 0;
+        ac.querySelectorAll(".accordion-item").forEach((e) => {
+          const m = e.dataset.t.includes(s.value.toLowerCase());
+          e.classList.toggle("d-none", !m);
+          n += m;
+        });
+        none.classList.toggle("d-none", n > 0);
+      };
+    </script>
+  </body>
+</html>
